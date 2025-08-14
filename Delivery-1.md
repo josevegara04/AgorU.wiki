@@ -7,10 +7,11 @@
 * José Benjamin Vega Ramírez
 
 ## Content table
-1. [Introduction]()
+1. [Introduction](#introduction)
+2. [References](#references)
 
 
-1. Introduction
-2. References
+## 1. Introduction
+## 2. References
    * Express.js documentation 
    * React documentation
