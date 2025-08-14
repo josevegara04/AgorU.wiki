@@ -6,10 +6,6 @@
 * Miguel Ángel Montoya Areiza
 * José Benjamin Vega Ramírez
 
-## Content table
-1. [Introduction](#introduction)
-2. [References](#references)
-
 
 ## 1. Introduction
 ## 2. References
