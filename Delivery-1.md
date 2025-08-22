@@ -8,6 +8,26 @@
 
 
 ## 1. Introduction
+1.1 Product perspective 
+Currently,the students often have multiple tools and scattered sources to find information about their classes and study materials, which results in wasted time and an inefficient experience. Following this idea, AgorU was developed. AgorU is a web platform designed for EAFIT University students with the goal of improving the course selection process through comments and reviews, as well as providing access to study resources.
+1.2 Product functions
+Student registration and authentication.
+Search for courses by name or semester.
+Posting reviews about courses with offensive language filtering.
+Commenting on study materials with automatic moderation of offensive content.
+
+1.3 User characteristics
+Main users: Eafit system engeneering undergraduate students.
+Technological experience level: basic to intermediate.
+Internet access and devices like laptops, tablets, or smartphones.
+Familiar with web forms and search systems.
+
+
+1.4 Limitations
+Not available without an internet connection.
+Offensive content will not be published.
+The search feature only includes courses registered in the internal database.
+Reviews and comments can only be posted when logged in using an EAFIT email account.
 
 ## 2. References
    * Express.js documentation 
