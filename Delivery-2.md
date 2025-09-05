@@ -1,4 +1,5 @@
 1. Architecture and Data
+
 1.1. Deployment Diagram
 <img width="720" height="488" alt="image" src="https://github.com/user-attachments/assets/29394d62-a468-4e48-be89-df12d283f321" />
 
@@ -9,3 +10,6 @@ The frontend, developed with React, communicates with the Backend through http/j
 * In order to get and store data, the server communicates with a MySQL data base located in Clever Cloud. 
 
 1.2. Component Diagram
+
+
+1.3. Data Model
