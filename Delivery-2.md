@@ -1,5 +1,4 @@
 # 1. Architecture and Data
-
 ## 1.1. Deployment Diagram
 <img width="720" height="488" alt="image" src="https://github.com/user-attachments/assets/29394d62-a468-4e48-be89-df12d283f321" />
 
