@@ -35,10 +35,6 @@ The frontend, developed with React, communicates with the Backend through http/j
 
 ***
 
-# 4. Video
+# 4. Video and Project Management
 
 * Link for the video: https://www.youtube.com/watch?v=1SWv4CFnOfA
-
-***
-
-# 5. Project Management
