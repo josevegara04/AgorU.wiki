@@ -22,6 +22,8 @@ The frontend, developed with React, communicates with the Backend through http/j
 
 <img width="769" height="561" alt="image" src="https://github.com/user-attachments/assets/e2a14610-35d0-49a1-9e8b-41b1a6805a10" />
 
+This is the Relational Database Model where it illustrates how the data is going to be stored. For this, we use a relational MySQL database where the main tables are: user, review and subject, each storing the information needed for AgorU functioning. 
+
 ***
 
 # 2. Mockups
