@@ -28,7 +28,12 @@ This is the Relational Database Model where it illustrates how the data is going
 
 # 2. Mockups
 
-***
+
+<img width="1448" height="1032" alt="Mask group" src="https://github.com/user-attachments/assets/5c2774b3-a0e0-4fdd-837a-0be444f1e76e" />
+<img width="1448" height="1032" alt="Mask group (1)" src="https://github.com/user-attachments/assets/c6fbdef1-e138-4070-8f68-b0a4441e140e" />
+<img width="1448" height="1032" alt="Mask group (2)" src="https://github.com/user-attachments/assets/c5bc8fa7-06e0-4c2f-abaf-f76dab95b009" />
+<img width="1448" height="1032" alt="Mask group (3)" src="https://github.com/user-attachments/assets/b9de0b61-1cda-45c6-8a51-60576f6af523" />
+
 
 # 3. Repository
 
