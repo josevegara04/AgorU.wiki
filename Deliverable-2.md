@@ -27,27 +27,17 @@ This is the Relational Database Model where it illustrates how the data is going
 ***
 
 # 2. Mockups
+<img width="1448" height="1032" alt="Mask group" src="https://github.com/user-attachments/assets/4e04c535-413a-4445-a915-7b68a6f83145" />
+<img width="1448" height="1032" alt="Mask group (1)" src="https://github.com/user-attachments/assets/4abb4512-1360-43e8-8015-cff816d1c319" />
+<img width="1448" height="1032" alt="Mask group (2)" src="https://github.com/user-attachments/assets/d176d68b-ead6-4f65-a412-1d835cddfac9" />
+<img width="1448" height="1032" alt="Mask group (3)" src="https://github.com/user-attachments/assets/65edbfa8-61a1-4aa6-832f-ab17da0d9d38" />
+<img width="1448" height="1032" alt="Mask group (4)" src="https://github.com/user-attachments/assets/26f49d75-b1f4-43b8-ad7e-a381b228a8f4" />
+<img width="1440" height="1024" alt="Login" src="https://github.com/user-attachments/assets/344e7764-ef32-423e-b632-2710c84e794e" />
+<img width="1440" height="1024" alt="Login (1)" src="https://github.com/user-attachments/assets/69ecc67c-3c7d-4bb2-95db-3831741ebf96" />
+<img width="1440" height="1024" alt="Login (2)" src="https://github.com/user-attachments/assets/f770c463-7992-4746-bbeb-1cb6d90c5112" />
+<img width="1440" height="1024" alt="Login (3)" src="https://github.com/user-attachments/assets/30d2f4e0-b222-45a9-8a9a-1a33ba9656e0" />
 
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/5c2774b3-a0e0-4fdd-837a-0be444f1e76e" alt="Pantalla 1" width="600">
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c6fbdef1-e138-4070-8f68-b0a4441e140e" alt="Pantalla 2" width="600">
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c5bc8fa7-06e0-4c2f-abaf-f76dab95b009" alt="Pantalla 3" width="600">
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d46f914b-ab28-4661-a57f-65d643b125bb" alt="Pantalla 4" width="600">
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b9de0b61-1cda-45c6-8a51-60576" alt="Pantalla 5" width="600">
-</p>
 
 
 
