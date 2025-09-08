@@ -29,12 +29,26 @@ This is the Relational Database Model where it illustrates how the data is going
 # 2. Mockups
 
 
-<img width="1300" height="950" alt="Mask group" src="https://github.com/user-attachments/assets/5c2774b3-a0e0-4fdd-837a-0be444f1e76e" />
-<img width="1448" height="1032" alt="Mask group (1)" src="https://github.com/user-attachments/assets/c6fbdef1-e138-4070-8f68-b0a4441e140e" />
-<img width="1448" height="1032" alt="Mask group (2)" src="https://github.com/user-attachments/assets/c5bc8fa7-06e0-4c2f-abaf-f76dab95b009" />
-<img
-<img width="1448" height="1032" alt="Mask group (4)" src="https://github.com/user-attachments/assets/d46f914b-ab28-4661-a57f-65d643b125bb" />
- width="1448" height="1032" alt="Mask group (3)" src="https://github.com/user-attachments/assets/b9de0b61-1cda-45c6-8a51-60576
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c2774b3-a0e0-4fdd-837a-0be444f1e76e" alt="Pantalla 1" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c6fbdef1-e138-4070-8f68-b0a4441e140e" alt="Pantalla 2" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c5bc8fa7-06e0-4c2f-abaf-f76dab95b009" alt="Pantalla 3" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d46f914b-ab28-4661-a57f-65d643b125bb" alt="Pantalla 4" width="600">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9de0b61-1cda-45c6-8a51-60576" alt="Pantalla 5" width="600">
+</p>
+
 
 
 
