@@ -24,3 +24,18 @@ This model shows how users relate to subjects, publish reviews, and share mater
 # 4. Usability and Acceptance Testing Plan
 ## 4.1. Test Objective
 Analyze the user's experience and interaction to determine if the application is simple, intuitive, and user-friendly. Evaluate how easily users can navigate, find features, and complete tasks like posting or commenting, as well as their satisfaction, clarity of design, and ease of learning. The goal is to ensure a smooth and efficient user experience. 
+
+## 4.2. User Context
+The target users are undergraduate university students aged 18–23, with moderate experience using digital tools like online learning platforms and academic or social forums.  
+
+Participants will be presented with an online environment that represents a university academic forum. In this space, they will be able to access different sections organized by subject (e.g., "Calculus I," "Programming," "Logic"), view other students' posts, comment, react, or upload study materials. 
+
+## 4.3. Assigned Tasks
+During the simulation, users will be asked to perform typical user actions, such as: 
+* Register a new user 
+* Log in  
+* Check the subjects list  
+* Check the published reviews from a subject 
+* Make a review about a subject 
+* React to a published review 
+* Log out
