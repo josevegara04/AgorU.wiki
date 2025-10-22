@@ -89,3 +89,19 @@ After conducting the usability tests, the following findings are summarized:
 Overall, the test results will allow the team to understand how real students interact with the platform and what parts need improvement. 
 If users find the interface easy to use and the navigation clear, it will confirm that the MVP meets the basic usability goals. 
 Based on user comments, the team will focus on improving visual organization, button labeling, and review posting flow to make the experience smoother for future releases. 
+
+
+# 5. Project Management
+
+## 5.1 Backlog
+
+| ID | Historia de Usuario | Criterios de Aceptación | Estado | Responsable |
+|----|----------------------|--------------------------|---------|--------------|
+| US01 | Como estudiante, quiero registrarme en AgorU para acceder a la plataforma. | El sistema valida correo institucional y guarda los datos correctamente. | Completada | Miguel Montoya |
+| US02 | Como estudiante, quiero buscar materias por nombre o código para ver reseñas. | La búsqueda retorna resultados relevantes con menos de 3 s de respuesta. |  Completada | Agarcía05 |
+| US03 | Como estudiante, quiero dejar una reseña sobre una materia que cursé. | La reseña incluye comentario, calificación y semestre cursado. |  Completada | Agarcía05 |
+| **US04** | **Como estudiante, quiero acceder a materiales de estudio compartidos por otros usuarios.** | **El sistema permite subir, visualizar y descargar archivos relacionados con una materia.** |  Pendiente | **Jose Vegara** |
+| US05 | Como usuario, quiero iniciar sesión con mis credenciales para acceder a mis reseñas. | El sistema autentica y redirige al dashboard personal. |  Completada | Jose Vegara |
+| US06 | Como usuario, quiero cerrar sesión de manera segura. | El sistema invalida el token de sesión y redirige al inicio. | ✅ Completada | Jose Vegara |
+| US07 | Como estudiante, quiero comentar o responder reseñas de otros usuarios. | Los comentarios se muestran ordenados por fecha y asociados a la reseña correspondiente. |  Completada | Samu López |
+
