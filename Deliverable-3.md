@@ -21,3 +21,7 @@ The User class generalizes into Admin, Student, and Professor, each with specifi
 Subject, Review, and Material represent the academic entities that interact within the system.
 This model shows how users relate to subjects, publish reviews, and share materials.
 
+#4. Usability and Acceptance Testing Plan
+##4.1. Test Objective
+* Analyze the user's experience and interaction to determine if the application is simple, intuitive, and user-friendly. Evaluate how easily users can navigate, find features, and complete tasks like posting or commenting, as well as their satisfaction, clarity of design, and ease of learning. The goal is to ensure a smooth and efficient user experience. 
+
