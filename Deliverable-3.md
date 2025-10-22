@@ -39,3 +39,42 @@ During the simulation, users will be asked to perform typical user actions, such
 * Make a review about a subject 
 * React to a published review 
 * Log out
+
+## 4.4. Test Recording and Tools 
+The test will be recorded using screen capture software (OBS Studio) to collect visual evidence of user interactions. 
+Observers will also take notes about user reactions, time to complete tasks, and any errors or confusions detected during the test. 
+Additionally, a Google Form will be used to collect responses to the pre-test and post-test questions, and the backend will store activity logs to track navigation patterns and task completion. 
+
+## 4.5. Pre-Test Questions 
+* Have you ever used an online forum or discussion board before? 
+* Which platforms or apps do you usually use to share study materials or interact with classmates? 
+* What do you expect from a forum designed for university students? 
+* What kind of features would make a student forum most useful for you? 
+
+## 4.6. Post-Test Questions 
+* How easy was it to complete the assigned tasks? (1–5) 
+* How intuitive did the system feel during use? (1–5) 
+* How visually clear and organized did you find the interface? (1–5) 
+* What part of the system did you find most useful? 
+* Which part did you find confusing or difficult to use, and why? 
+* What improvements would you suggest for the forum’s design or functionality? 
+* How likely are you to use this forum again for your studies? (1–5)
+
+## 4.7. Results and Analysis 
+After conducting the usability tests, the following findings are summarized: 
+
+* Task Success Rate: All participants successfully completed the assigned tasks, with no critical errors. 
+* Average completion time per task: 
+* Register: 13 seconds 
+* Log in: 8 seconds 
+* View Subjects 4 seconds 
+* Write a review: 4 seconds 
+* React to a review: 2 seconds 
+* Log out: 3 seconds 
+* Errors, Difficulties, or Suggestions: No errors were observed during the tests, but it is suggested to increase the content on the homepage. 
+* Analysis: It shows that the main tasks are completed quickly and efficiently, indicating a good level of usability. However, the observations and comments highlight opportunities for improvement in visual organization, which could enhance user satisfaction.
+
+## 4.8. Comments and Conclusions 
+Overall, the test results will allow the team to understand how real students interact with the platform and what parts need improvement. 
+If users find the interface easy to use and the navigation clear, it will confirm that the MVP meets the basic usability goals. 
+Based on user comments, the team will focus on improving visual organization, button labeling, and review posting flow to make the experience smoother for future releases. 
