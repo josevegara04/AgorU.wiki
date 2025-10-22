@@ -107,7 +107,6 @@ Based on user comments, the team will focus on improving visual organization, bu
 
 ## 5.2 Weekly Meetings – Week of October 14–20, 2025
 
-## 5.2 Weekly Meetings – Week of October 14–20, 2025
 
 | Team Member | What did you do last week? | What will you do this week? | Obstacles |
 |--------------|----------------------------|------------------------------|------------|
@@ -116,3 +115,12 @@ Based on user comments, the team will focus on improving visual organization, bu
 | **Alejandro García Cortes** | Joined the meeting to analyze the progress of the AI implementation and validate pending adjustments. | Work with Alejandro Flórez to design and document the Usability and Acceptance Testing Plan. |  |
 | **Miguel Montoya Areiza** | Collaborated in the review meeting and helped plan the next steps for implementing the AI. | Conduct AI testing and integration alongside Jose Vega, and refine the product’s visual design elements. |  |
 | **Alejandro Flórez Cadavid** | Took part in the meeting to align on the AI implementation process and the remaining project goals. | Develop the Usability and Acceptance Testing Plan together with Alejandro García and ensure consistency with project objectives. | |
+
+## 5.3. Retrospective
+
+* What should we continue doing? 
+Continue holding meetings to divide responsibilities.
+* What should we start doing? 
+Focus on ensuring that the minimum viable product meets the expectations we aim for.
+* What should we stop doing? 
+Lack of communication when problems arise.
