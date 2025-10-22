@@ -104,3 +104,15 @@ Based on user comments, the team will focus on improving visual organization, bu
 | US05 | As a user, I want to log in with my credentials to access my reviews. | The system authenticates the user and redirects to the personal dashboard. | Completed |
 | US06 | As a user, I want to log out securely. | The system invalidates the session token and redirects to the home page. |  Completed |
 | US07 | As a student, I want to comment on or reply to other users’ reviews. | Comments are displayed in chronological order and linked to their corresponding review. |  Completed |
+
+## 5.2 Weekly Meetings – Week of October 14–20, 2025
+
+## 5.2 Weekly Meetings – Week of October 14–20, 2025
+
+| Team Member | What did you do last week? | What will you do this week? | Obstacles |
+|--------------|----------------------------|------------------------------|------------|
+| **Jose Vega Ramirez** | Met with the team to review the progress on the AI implementation and discuss design improvements for the platform. | Perform functional tests of the AI feature together with Miguel, and refine the product interface for a better user experience. |  |
+| **Samuel López Gómez** | Participated in the team meeting to review the AI integration and overall project status. | Review feedback from Deliverable #2 to improve the updated diagrams and assist Alejandro García and Alejandro Flórez with the Usability and Acceptance Testing Plan. |  |
+| **Alejandro García Cortes** | Joined the meeting to analyze the progress of the AI implementation and validate pending adjustments. | Work with Alejandro Flórez to design and document the Usability and Acceptance Testing Plan. |  |
+| **Miguel Montoya Areiza** | Collaborated in the review meeting and helped plan the next steps for implementing the AI. | Conduct AI testing and integration alongside Jose Vega, and refine the product’s visual design elements. |  |
+| **Alejandro Flórez Cadavid** | Took part in the meeting to align on the AI implementation process and the remaining project goals. | Develop the Usability and Acceptance Testing Plan together with Alejandro García and ensure consistency with project objectives. | |
