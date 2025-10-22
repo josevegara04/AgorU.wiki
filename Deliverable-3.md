@@ -95,13 +95,12 @@ Based on user comments, the team will focus on improving visual organization, bu
 
 ## 5.1 Backlog
 
-| ID | Historia de Usuario | Criterios de Aceptación | Estado |
-|----|----------------------|--------------------------|---------|
-| US01 | Como estudiante, quiero registrarme en AgorU para acceder a la plataforma. | El sistema valida correo institucional y guarda los datos correctamente. | Completada | 
-| US02 | Como estudiante, quiero buscar materias por nombre o código para ver reseñas. | La búsqueda retorna resultados relevantes con menos de 3 s de respuesta. |  Completada | 
-| US03 | Como estudiante, quiero dejar una reseña sobre una materia que cursé. | La reseña incluye comentario, calificación y semestre cursado. |  Completada |
-| **US04** | **Como estudiante, quiero acceder a materiales de estudio compartidos por otros usuarios.** | **El sistema permite subir, visualizar y descargar archivos relacionados con una materia.** |  Pendiente |
-| US05 | Como usuario, quiero iniciar sesión con mis credenciales para acceder a mis reseñas. | El sistema autentica y redirige al dashboard personal. |  Completada |
-| US06 | Como usuario, quiero cerrar sesión de manera segura. | El sistema invalida el token de sesión y redirige al inicio. | Completada |
-| US07 | Como estudiante, quiero comentar o responder reseñas de otros usuarios. | Los comentarios se muestran ordenados por fecha y asociados a la reseña correspondiente. |  Completada |
-
+| ID | User Story | Acceptance Criteria | Status |
+|----|-------------|---------------------|---------|
+| US01 | As a student, I want to register on AgorU to access the platform. | The system validates the institutional email and saves the data correctly. | Completed |
+| US02 | As a student, I want to search for subjects by name or code to view reviews. | The search returns relevant results in less than 3 seconds. |  Completed |
+| US03 | As a student, I want to post a review about a subject I have taken. | The review includes a comment, rating, and the semester when it was taken. |  Completed |
+| **US04** | **As a student, I want to access study materials shared by other users.** | **The system allows uploading, viewing, and downloading files related to a subject.** |  Pending |
+| US05 | As a user, I want to log in with my credentials to access my reviews. | The system authenticates the user and redirects to the personal dashboard. | Completed |
+| US06 | As a user, I want to log out securely. | The system invalidates the session token and redirects to the home page. |  Completed |
+| US07 | As a student, I want to comment on or reply to other users’ reviews. | Comments are displayed in chronological order and linked to their corresponding review. |  Completed |
