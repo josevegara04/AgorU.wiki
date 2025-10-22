@@ -105,7 +105,7 @@ Based on user comments, the team will focus on improving visual organization, bu
 | US06 | As a user, I want to log out securely. | The system invalidates the session token and redirects to the home page. |  Completed |
 | US07 | As a student, I want to comment on or reply to other users’ reviews. | Comments are displayed in chronological order and linked to their corresponding review. |  Completed |
 
-## 5.2 Weekly Meetings – Week of October 14–20, 2025
+## 5.2 Weekly Meetings 
 
 
 | Team Member | What did you do last week? | What will you do this week? | Obstacles |
@@ -124,3 +124,12 @@ Continue holding meetings to divide responsibilities.
 Focus on ensuring that the minimum viable product meets the expectations we aim for.
 * What should we stop doing? 
 Lack of communication when problems arise.
+
+# 6. Sprint Review
+During this sprint, the *AgorU* team presented the MVP of the platform, designed to provide a space where students can share reviews about the courses they have taken, helping others make better academic decisions.  
+The project combines collaboration, technology, and innovation through a simple interface and an artificial intelligence feature that analyzes comments to offer clearer and more useful insights.  
+The pitch was presented by **Jose Vega Ramírez**, who explained the project’s vision and the value it brings to the university community.
+
+* New design and new implementation(AI with Gemini)
+<img width="1365" height="604" alt="image" src="https://github.com/user-attachments/assets/aea25957-a066-4c31-ae0f-cdd3e9b5e1d2" />
+<img width="1365" height="604" alt="image" src="https://github.com/user-attachments/assets/df7eebdf-dbc0-4107-b6f4-453ba4eea9f7" />
